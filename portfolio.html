@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio — Plasma Studio</title>
+  <meta name="description" content="Portraits, couples, families and products shot on location and in-studio, all retouched by hand.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500&family=Inter:wght@400;500&family=Manrope:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page-portfolio">
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Plasma studio — home">
+        <span class="logo-mark"><img src="assets/icons/logo-dark.svg" alt="" width="30" height="39"></span>
+        <span class="logo-text">Plasma studio</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <div class="nav-dropdown">
+          <button class="nav-link nav-dropdown-toggle" aria-expanded="false" aria-controls="services-menu">
+            Services <img src="assets/icons/chevron-down.svg" alt="" width="24" height="24">
+          </button>
+          <ul class="nav-dropdown-menu" id="services-menu">
+            <li><a href="service-modeling.html">Modeling Photography</a></li>
+            <li><a href="service-product.html">Product Photography</a></li>
+            <li><a href="service-couples.html">Couples Sessions</a></li>
+            <li><a href="service-family.html">Family Photography</a></li>
+            <li><a href="service-event.html">Event Photography</a></li>
+          </ul>
+        </div>
+        <a href="portfolio.html" class="nav-link is-active" aria-current="page">Portfolio</a>
+      </nav>
+
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <img src="assets/icons/menu.svg" alt="" width="24" height="24">
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ MOBILE MENU ============ -->
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <div class="mobile-menu-header">
+      <a href="index.html" class="logo" aria-label="Plasma studio — home">
+        <span class="logo-mark"><img src="assets/icons/logo-dark.svg" alt="" width="30" height="39"></span>
+        <span class="logo-text">Plasma studio</span>
+      </a>
+      <button class="menu-close" aria-label="Close menu">
+        <img src="assets/icons/close.svg" alt="" width="24" height="24">
+      </button>
+    </div>
+    <nav class="mobile-nav" aria-label="Mobile">
+      <a href="index.html" class="mobile-nav-item">Home</a>
+      <a href="about.html" class="mobile-nav-item">About</a>
+      <button class="mobile-nav-item mobile-services-toggle" aria-expanded="false" aria-controls="mobile-services">
+        Services <img src="assets/icons/chevron-up.svg" alt="" width="24" height="24" class="chev">
+      </button>
+      <div class="mobile-services" id="mobile-services">
+        <a href="service-modeling.html">Modeling Photography</a>
+        <a href="service-product.html">Product Photography</a>
+        <a href="service-couples.html">Couples Sessions</a>
+        <a href="service-family.html">Family Photography</a>
+        <a href="service-event.html">Event Photography</a>
+      </div>
+      <a href="portfolio.html" class="mobile-nav-item is-active" aria-current="page">
+        Portfolio <img src="assets/icons/active-dot.svg" alt="" width="8" height="8">
+      </a>
+    </nav>
+    <div class="mobile-menu-footer">
+      <a href="book.html" class="btn btn-primary btn-block">Book a session</a>
+      <div class="mobile-menu-contact">
+        <p class="mm-title">Get in touch</p>
+        <a href="mailto:support@vidsync.com">support@vidsync.com</a>
+        <a href="tel:+18001234567">+1-800-123-4567</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="pf-hero">
+      <p class="eyebrow">Portfolio</p>
+      <h1 class="pf-title">A few of our favorite moments</h1>
+      <p class="pf-sub">Portraits, couples, families and products, shot on location and in-studio, all retouched by hand.</p>
+    </section>
+
+    <!-- ============ FILTERS ============ -->
+    <div class="pf-filters" role="group" aria-label="Filter portfolio">
+      <button class="pf-chip is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+      <button class="pf-chip" type="button" data-filter="portraits" aria-pressed="false">Portraits</button>
+      <button class="pf-chip" type="button" data-filter="couples" aria-pressed="false">Couples</button>
+      <button class="pf-chip" type="button" data-filter="family" aria-pressed="false">Family</button>
+      <button class="pf-chip" type="button" data-filter="events" aria-pressed="false">Events</button>
+      <button class="pf-chip" type="button" data-filter="product" aria-pressed="false">Product</button>
+      <button class="pf-chip" type="button" data-filter="modeling" aria-pressed="false">Modeling</button>
+    </div>
+
+    <!-- ============ GALLERY ============
+         Cards are in reading order. js/main.js deals them left-to-right into 3 columns
+         (2 on phones) and re-deals them when a filter changes.
+         data-h = photo height on desktop, data-hm = on phones (from the Figma frames). -->
+    <section class="pf-gallery">
+      <div class="pf-grid" data-lightbox>
+        <figure class="pf-card" data-cat="couples" data-h="420" data-hm="210">
+          <button class="gallery-item" type="button" data-caption="Amara &amp; Noah · Couples"><img src="assets/images/couples-meadow.webp" alt="Smiling couple in white linen sitting close together in a grassy meadow" loading="lazy" style="object-position: center 30%"></button>
+          <figcaption><span class="pf-card-title">Amara &amp; Noah</span><span class="pf-card-cat">Couples</span></figcaption>
+        </figure>
+        <figure class="pf-card" data-cat="couples" data-h="500" data-hm="250">
+          <button class="gallery-item" type="button" data-caption="Sunset Engagement · Couples"><img src="assets/images/work-couples.jpg" alt="Couple embracing outdoors in cream outfits" loading="lazy"></button>
+          <figcaption><span class="pf-card-title">Sunset Engagement</span><span class="pf-card-cat">Couples</span></figcaption>
+        </figure>
+        <figure class="pf-card" data-cat="family" data-h="340" data-hm="170">
+          <button class="gallery-item" type="button" data-caption="Beach Day · Family"><img src="assets/images/family-beach.jpg" alt="Laughing family of four playing together on a sunny beach" loading="lazy" style="object-position: 55% 30%"></button>
+          <figcaption><span class="pf-card-title">Beach Day</span><span class="pf-card-cat">Family</span></figcaption>
+        </figure>
+        <figure class="pf-card" data-cat="family" data-h="340" data-hm="170">
+          <button class="gallery-item" type="button" data-caption="The Rahman Family · Family"><img src="assets/images/work-family.jpg" alt="Family of four smiling together on a sofa" loading="lazy"></button>
+          <figcaption><span class="pf-card-title">The Rahman Family</span><span class="pf-card-cat">Family</span></figcaption>
+        </figure>
+        <figure class="pf-card" data-cat="portraits" data-h="420" data-hm="210">
+          <button class="gallery-item" type="button" data-caption="Personal Branding · Portraits"><img src="assets/images/testimonial-client.jpg" alt="Woman in a black blazer seated with arms crossed" loading="lazy"></button>
+          <figcaption><span class="pf-card-title">Personal Branding</span><span class="pf-card-cat">Portraits</span></figcaption>
+        </figure>
+        <figure class="pf-card" data-cat="portraits" data-h="500" data-hm="250">
+          <button class="gallery-item" type="button" data-caption="Golden Hour · Portraits"><img src="assets/images/modeling-work-2.jpg" alt="Smiling woman with curly red hair in a straw hat" loading="lazy"></button>
+          <figcaption><span class="pf-card-title">Golden Hour</span><span class="pf-card-cat">Portraits</span></figcaption>
+        </figure>
+        <figure class="pf-card" data-cat="modeling" data-h="500" data-hm="250">
+          <button class="gallery-item" type="button" data-caption="Studio Portrait · Modeling"><img src="assets/images/service-modeling.jpg" alt="Model seated in a cream suit" loading="lazy"></button>
+          <figcaption><span class="pf-card-title">Studio Portrait</span><span class="pf-card-cat">Modeling</span></figcaption>
+        </figure>
+        <figure class="pf-card" data-cat="couples" data-h="340" data-hm="170">
+          <button class="gallery-item" type="button" data-caption="Harbour View · Couples"><img src="assets/images/couples-waterfront.webp" alt="Couple smiling at each other on a leafy hill above a city waterfront" loading="lazy" style="object-position: 70% center"></button>
+          <figcaption><span class="pf-card-title">Harbour View</span><span class="pf-card-cat">Couples</span></figcaption>
+        </figure>
+        <figure class="pf-card" data-cat="events" data-h="420" data-hm="210">
+          <button class="gallery-item" type="button" data-caption="First Birthday · Events"><img src="assets/images/event-birthday.jpg" alt="Laughing toddler in a pink tutu holding a giant lollipop at a garden birthday party" loading="lazy" style="object-position: 68% center"></button>
+          <figcaption><span class="pf-card-title">First Birthday</span><span class="pf-card-cat">Events</span></figcaption>
+        </figure>
+
+        <!-- "Load more work" cards (data-more): hidden until the button is clicked.
+             Photos come from the homepage hero ring. -->
+        <figure class="pf-card" data-more data-cat="portraits" data-h="420" data-hm="250">
+          <button class="gallery-item" type="button" data-caption="Street Style · Portraits"><img src="assets/images/hero-1.png" alt="Man in a padded vest looking at his phone" loading="lazy" style="object-position: 40% center"></button>
+          <figcaption><span class="pf-card-title">Street Style</span><span class="pf-card-cat">Portraits</span></figcaption>
+        </figure>
+        <figure class="pf-card" data-more data-cat="product" data-h="340" data-hm="250">
+          <button class="gallery-item" type="button" data-caption="Café Menu · Product"><img src="assets/images/hero-7.jpg" alt="Barista holding an iced matcha and an iced latte" loading="lazy"></button>
+          <figcaption><span class="pf-card-title">Café Menu</span><span class="pf-card-cat">Product</span></figcaption>
+        </figure>
+        <figure class="pf-card" data-more data-cat="modeling" data-h="420" data-hm="250">
+          <button class="gallery-item" type="button" data-caption="Color Pop · Modeling"><img src="assets/images/hero-2.jpg" alt="Fashion portrait with sunglasses and a checked jacket" loading="lazy" style="object-position: center 25%"></button>
+          <figcaption><span class="pf-card-title">Color Pop</span><span class="pf-card-cat">Modeling</span></figcaption>
+        </figure>
+        <figure class="pf-card" data-more data-cat="product" data-h="340" data-hm="210">
+          <button class="gallery-item" type="button" data-caption="Capsule Wardrobe · Product"><img src="assets/images/hero-6.webp" alt="Clothing rack with jackets, a hat and suede heels" loading="lazy"></button>
+          <figcaption><span class="pf-card-title">Capsule Wardrobe</span><span class="pf-card-cat">Product</span></figcaption>
+        </figure>
+        <figure class="pf-card" data-more data-cat="product" data-h="420" data-hm="270">
+          <button class="gallery-item" type="button" data-caption="Brewery Campaign · Product"><img src="assets/images/hero-8.webp" alt="Beer bottle against a glowing red background" loading="lazy"></button>
+          <figcaption><span class="pf-card-title">Brewery Campaign</span><span class="pf-card-cat">Product</span></figcaption>
+        </figure>
+        <figure class="pf-card" data-more data-cat="modeling" data-h="340" data-hm="250">
+          <button class="gallery-item" type="button" data-caption="Tailored Look · Modeling"><img src="assets/images/hero-3.jpg" alt="Man in a beige suit" loading="lazy" style="object-position: center 25%"></button>
+          <figcaption><span class="pf-card-title">Tailored Look</span><span class="pf-card-cat">Modeling</span></figcaption>
+        </figure>
+        <figure class="pf-card" data-more data-cat="product" data-h="340" data-hm="270">
+          <button class="gallery-item" type="button" data-caption="Studio Audio · Product"><img src="assets/images/hero-9.webp" alt="Burgundy headphones on a beige plinth" loading="lazy"></button>
+          <figcaption><span class="pf-card-title">Studio Audio</span><span class="pf-card-cat">Product</span></figcaption>
+        </figure>
+        <figure class="pf-card" data-more data-cat="product" data-h="340" data-hm="210">
+          <button class="gallery-item" type="button" data-caption="Dessert Feature · Product"><img src="assets/images/hero-10.jpg" alt="Chocolate sundae topped with a cherry" loading="lazy" style="object-position: center 25%"></button>
+          <figcaption><span class="pf-card-title">Dessert Feature</span><span class="pf-card-cat">Product</span></figcaption>
+        </figure>
+        <figure class="pf-card" data-more data-cat="modeling" data-h="340" data-hm="290">
+          <button class="gallery-item" type="button" data-caption="Sound &amp; Style · Modeling"><img src="assets/images/portfolio-audio.webp" alt="Woman in a cream sweater wearing pale pink headphones" loading="lazy" style="object-position: 45% center"></button>
+          <figcaption><span class="pf-card-title">Sound &amp; Style</span><span class="pf-card-cat">Modeling</span></figcaption>
+        </figure>
+        <figure class="pf-card" data-more data-cat="portraits" data-h="420" data-hm="210">
+          <button class="gallery-item" type="button" data-caption="Executive Portrait · Portraits"><img src="assets/images/portfolio-executive.jpg" alt="Woman in a striped shirt holding a black leather folio in an office" loading="lazy" style="object-position: center 25%"></button>
+          <figcaption><span class="pf-card-title">Executive Portrait</span><span class="pf-card-cat">Portraits</span></figcaption>
+        </figure>
+        <figure class="pf-card" data-more data-cat="product" data-h="420" data-hm="290">
+          <button class="gallery-item" type="button" data-caption="Slow Morning · Product"><img src="assets/images/portfolio-cafe.jpg" alt="Two lattes and a croissant on a small white table" loading="lazy" style="object-position: center 68%"></button>
+          <figcaption><span class="pf-card-title">Slow Morning</span><span class="pf-card-cat">Product</span></figcaption>
+        </figure>
+        <figure class="pf-card" data-more data-cat="portraits" data-h="420" data-hm="210">
+          <button class="gallery-item" type="button" data-caption="City Crew · Portraits"><img src="assets/images/portfolio-group.jpg" alt="Group of six friends standing together on a city street" loading="lazy" style="object-position: center 40%"></button>
+          <figcaption><span class="pf-card-title">City Crew</span><span class="pf-card-cat">Portraits</span></figcaption>
+        </figure>
+        <figure class="pf-card" data-more data-cat="portraits" data-h="340" data-hm="217">
+          <button class="gallery-item" type="button" data-caption="Weekend Edit · Portraits"><img src="assets/images/portfolio-amara.jpg" alt="Woman in a utility jacket adjusting her watch" loading="lazy"></button>
+          <figcaption><span class="pf-card-title">Weekend Edit</span><span class="pf-card-cat">Portraits</span></figcaption>
+        </figure>
+        <figure class="pf-card" data-more data-cat="product" data-h="340" data-hm="210">
+          <button class="gallery-item" type="button" data-caption="Product Launch · Product"><img src="assets/images/portfolio-product.jpg" alt="Woman in a white skirt carrying a pink backpack" loading="lazy" style="object-position: center 35%"></button>
+          <figcaption><span class="pf-card-title">Product Launch</span><span class="pf-card-cat">Product</span></figcaption>
+        </figure>
+        <figure class="pf-card" data-more data-cat="portraits" data-h="340" data-hm="170">
+          <button class="gallery-item" type="button" data-caption="City Portrait · Portraits"><img src="assets/images/modeling-work-1.jpg" alt="Man in a cream cardigan and sunglasses on a phone call" loading="lazy"></button>
+          <figcaption><span class="pf-card-title">City Portrait</span><span class="pf-card-cat">Portraits</span></figcaption>
+        </figure>
+        <figure class="pf-card" data-more data-cat="modeling" data-h="340" data-hm="170">
+          <button class="gallery-item" type="button" data-caption="Editorial Look · Modeling"><img src="assets/images/modeling-work-3.jpg" alt="Woman with dark lips in a fashionable utility jacket" loading="lazy" style="object-position: center 25%"></button>
+          <figcaption><span class="pf-card-title">Editorial Look</span><span class="pf-card-cat">Modeling</span></figcaption>
+        </figure>
+        <figure class="pf-card" data-more data-cat="events" data-h="340" data-hm="210">
+          <button class="gallery-item" type="button" data-caption="Shoulder Ride · Events"><img src="assets/images/event-dad-son.jpg" alt="Laughing toddler riding on his dad's shoulders in front of a teal garage door" loading="lazy" style="object-position: center 45%"></button>
+          <figcaption><span class="pf-card-title">Shoulder Ride</span><span class="pf-card-cat">Events</span></figcaption>
+        </figure>
+        <figure class="pf-card" data-more data-cat="events" data-h="340" data-hm="210">
+          <button class="gallery-item" type="button" data-caption="Golden Meadow · Events"><img src="assets/images/event-meadow-kids.webp" alt="Smiling mother with her son and daughter in a sunlit meadow" loading="lazy" style="object-position: center 30%"></button>
+          <figcaption><span class="pf-card-title">Golden Meadow</span><span class="pf-card-cat">Events</span></figcaption>
+        </figure>
+      </div>
+      <p class="pf-empty" hidden>No work in this category yet.</p>
+      <!-- Reveals the data-more cards above, then hides itself (js/main.js) -->
+      <button class="btn btn-outline pf-more" type="button">Load more work</button>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta" id="contact">
+      <div class="cta-copy">
+        <h2>Let's Create Something Beautiful Together</h2>
+        <p>Reach out and let's plan a session that feels like you.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="book.html" class="btn btn-light">Book a session</a>
+        <a href="index.html#services" class="btn btn-outline-light">View services</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo logo-light" aria-label="Plasma studio — home">
+          <span class="logo-mark"><img src="assets/icons/logo-light.svg" alt="" width="30" height="39"></span>
+          <span class="logo-text">Plasma studio</span>
+        </a>
+        <p>Portrait and lifestyle photography studio capturing real moments with natural light, honest emotion and timeless edits.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <p class="footer-title">Quick Links</p>
+          <a href="about.html">About</a>
+          <a href="index.html#services">Services</a>
+          <a href="portfolio.html">Portfolio</a>
+        </div>
+        <div class="footer-col footer-contact">
+          <p class="footer-title">Contact Us</p>
+          <a href="mailto:support@vidsync.com" class="contact-item"><span class="contact-icon"><img src="assets/icons/mail.svg" alt="" width="20" height="20"></span>support@vidsync.com</a>
+          <a href="tel:+18001234567" class="contact-item"><span class="contact-icon"><img src="assets/icons/phone.svg" alt="" width="20" height="20"></span>+1-800-123-4567</a>
+          <p class="contact-item"><span class="contact-icon"><img src="assets/icons/location.svg" alt="" width="20" height="20"></span>123 Scheduler St, Tech City, USA</p>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-credit">
+      <p>Designed &amp; Developed by Kazi Mabruk</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

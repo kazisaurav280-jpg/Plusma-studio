@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a Session — Plasma Studio</title>
+  <meta name="description" content="Choose what you need, pick a time that suits you, and we'll confirm within 24 hours.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500&family=Inter:wght@400;500&family=Manrope:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page-book">
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Plasma studio — home">
+        <span class="logo-mark"><img src="assets/icons/logo-dark.svg" alt="" width="30" height="39"></span>
+        <span class="logo-text">Plasma studio</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <div class="nav-dropdown">
+          <button class="nav-link nav-dropdown-toggle" aria-expanded="false" aria-controls="services-menu">
+            Services <img src="assets/icons/chevron-down.svg" alt="" width="24" height="24">
+          </button>
+          <ul class="nav-dropdown-menu" id="services-menu">
+            <li><a href="service-modeling.html">Modeling Photography</a></li>
+            <li><a href="service-product.html">Product Photography</a></li>
+            <li><a href="service-couples.html">Couples Sessions</a></li>
+            <li><a href="service-family.html">Family Photography</a></li>
+            <li><a href="service-event.html">Event Photography</a></li>
+          </ul>
+        </div>
+        <a href="portfolio.html" class="nav-link">Portfolio</a>
+      </nav>
+
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <img src="assets/icons/menu.svg" alt="" width="24" height="24">
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ MOBILE MENU ============ -->
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <div class="mobile-menu-header">
+      <a href="index.html" class="logo" aria-label="Plasma studio — home">
+        <span class="logo-mark"><img src="assets/icons/logo-dark.svg" alt="" width="30" height="39"></span>
+        <span class="logo-text">Plasma studio</span>
+      </a>
+      <button class="menu-close" aria-label="Close menu">
+        <img src="assets/icons/close.svg" alt="" width="24" height="24">
+      </button>
+    </div>
+    <nav class="mobile-nav" aria-label="Mobile">
+      <a href="index.html" class="mobile-nav-item">Home</a>
+      <a href="about.html" class="mobile-nav-item">About</a>
+      <button class="mobile-nav-item mobile-services-toggle" aria-expanded="false" aria-controls="mobile-services">
+        Services <img src="assets/icons/chevron-up.svg" alt="" width="24" height="24" class="chev">
+      </button>
+      <div class="mobile-services" id="mobile-services">
+        <a href="service-modeling.html">Modeling Photography</a>
+        <a href="service-product.html">Product Photography</a>
+        <a href="service-couples.html">Couples Sessions</a>
+        <a href="service-family.html">Family Photography</a>
+        <a href="service-event.html">Event Photography</a>
+      </div>
+      <a href="portfolio.html" class="mobile-nav-item">Portfolio</a>
+    </nav>
+    <div class="mobile-menu-footer">
+      <a href="book.html" class="btn btn-primary btn-block">Book a session</a>
+      <div class="mobile-menu-contact">
+        <p class="mm-title">Get in touch</p>
+        <a href="mailto:support@vidsync.com">support@vidsync.com</a>
+        <a href="tel:+18001234567">+1-800-123-4567</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="bk-hero">
+      <p class="eyebrow">Book a session</p>
+      <h1 class="bk-title">Let's plan your session</h1>
+      <p class="bk-sub">Choose what you need, pick a time that suits you, and we'll confirm within 24 hours.</p>
+    </section>
+
+    <!-- ============ BOOKING FORM ============
+         All behaviour (selections, calendar, live summary, validation, thank-you)
+         lives in the "Booking form" section of js/main.js. -->
+    <form class="booking" id="booking-form" novalidate>
+      <div class="bk-steps">
+
+        <!-- Step 1 -->
+        <fieldset class="bk-step" data-step="service">
+          <legend class="bk-step-head">
+            <span class="bk-step-num">Step 1 of 4</span>
+            <span class="bk-step-title">Choose your session</span>
+            <span class="bk-step-sub">What kind of photos are you after?</span>
+          </legend>
+          <div class="bk-options">
+            <label class="bk-opt"><input type="radio" name="service" value="modeling" data-label="Modeling Photography">
+              <span class="bk-opt-body"><span class="bk-opt-title">Modeling Photography</span><span class="bk-opt-desc">Polished, natural portraits for social or professional use.</span></span><span class="bk-radio"></span></label>
+            <label class="bk-opt"><input type="radio" name="service" value="product" data-label="Product Photography">
+              <span class="bk-opt-body"><span class="bk-opt-title">Product Photography</span><span class="bk-opt-desc">Imagery that builds trust with your audience.</span></span><span class="bk-radio"></span></label>
+            <label class="bk-opt"><input type="radio" name="service" value="couples" data-label="Couples Sessions">
+              <span class="bk-opt-body"><span class="bk-opt-title">Couples Sessions</span><span class="bk-opt-desc">Genuine, unposed moments for the two of you.</span></span><span class="bk-radio"></span></label>
+            <label class="bk-opt"><input type="radio" name="service" value="family" data-label="Family Photography">
+              <span class="bk-opt-body"><span class="bk-opt-title">Family Photography</span><span class="bk-opt-desc">Real smiles, documented for families of every size.</span></span><span class="bk-radio"></span></label>
+            <label class="bk-opt"><input type="radio" name="service" value="event" data-label="Event Photography">
+              <span class="bk-opt-body"><span class="bk-opt-title">Event Photography</span><span class="bk-opt-desc">Candid coverage for launches and gatherings.</span></span><span class="bk-radio"></span></label>
+          </div>
+          <p class="bk-error" role="alert"></p>
+        </fieldset>
+
+        <!-- Step 2 -->
+        <fieldset class="bk-step" data-step="package">
+          <legend class="bk-step-head">
+            <span class="bk-step-num">Step 2 of 4</span>
+            <span class="bk-step-title">Pick a package</span>
+            <span class="bk-step-sub">You can change this later if you need more time or images.</span>
+          </legend>
+          <div class="bk-options">
+            <label class="bk-opt"><input type="radio" name="package" value="basic" data-label="Basic" data-price="$350" data-duration="1 hour" data-includes="Includes 15 retouched images and a private online gallery.">
+              <span class="bk-opt-body"><span class="bk-opt-title">Basic</span><span class="bk-opt-desc">1-hour session · 1 location · 15 edited images</span><span class="bk-opt-meta">$350</span></span><span class="bk-radio"></span></label>
+            <label class="bk-opt"><input type="radio" name="package" value="exclusive" data-label="Exclusive" data-price="$650" data-duration="2 hours" data-includes="Includes 35 retouched images and a private online gallery.">
+              <span class="bk-opt-body"><span class="bk-opt-title">Exclusive</span><span class="bk-opt-desc">2-hour session · 1 location · 35 edited images</span><span class="bk-opt-meta">$650</span></span><span class="bk-radio"></span></label>
+            <label class="bk-opt"><input type="radio" name="package" value="platinum" data-label="Platinum" data-price="$30 / month" data-duration="4 hours" data-includes="Includes 60+ retouched images, full planning and print-ready files.">
+              <span class="bk-opt-body"><span class="bk-opt-title">Platinum</span><span class="bk-opt-desc">4-hour session · multiple locations · 60+ images</span><span class="bk-opt-meta">$30 / month</span></span><span class="bk-radio"></span></label>
+          </div>
+          <p class="bk-error" role="alert"></p>
+        </fieldset>
+
+        <!-- Step 3 -->
+        <fieldset class="bk-step" data-step="when">
+          <legend class="bk-step-head">
+            <span class="bk-step-num">Step 3 of 4</span>
+            <span class="bk-step-title">Date, time &amp; location</span>
+            <span class="bk-step-sub">Times shown in your local time. We're closed on Sundays.</span>
+          </legend>
+          <div class="bk-when">
+            <div class="bk-cal" aria-label="Choose a date">
+              <div class="bk-cal-head">
+                <p class="bk-cal-month" aria-live="polite"></p>
+                <button class="bk-cal-nav bk-cal-prev" type="button" aria-label="Previous month"></button>
+                <button class="bk-cal-nav bk-cal-next" type="button" aria-label="Next month"></button>
+              </div>
+              <div class="bk-cal-grid" role="grid"></div>
+            </div>
+            <div class="bk-when-side">
+              <p class="bk-label bk-times-label">Available times · pick a date first</p>
+              <div class="bk-slots" role="radiogroup" aria-label="Available times"></div>
+              <p class="bk-label bk-loc-label">Location</p>
+              <div class="bk-options bk-options--stack">
+                <label class="bk-opt"><input type="radio" name="location" value="studio" data-label="In-studio">
+                  <span class="bk-opt-body"><span class="bk-opt-title">In-studio</span><span class="bk-opt-desc">Our natural-light studio with backdrops and props.</span></span><span class="bk-radio"></span></label>
+                <label class="bk-opt"><input type="radio" name="location" value="on-location" data-label="On location">
+                  <span class="bk-opt-body"><span class="bk-opt-title">On location</span><span class="bk-opt-desc">A spot of your choice. We'll scout the light together.</span></span><span class="bk-radio"></span></label>
+              </div>
+            </div>
+          </div>
+          <p class="bk-error" role="alert"></p>
+        </fieldset>
+
+        <!-- Step 4 -->
+        <fieldset class="bk-step" data-step="details">
+          <legend class="bk-step-head">
+            <span class="bk-step-num">Step 4 of 4</span>
+            <span class="bk-step-title">Your details</span>
+            <span class="bk-step-sub">We'll only use these to confirm your booking.</span>
+          </legend>
+          <div class="bk-fields">
+            <div class="bk-field">
+              <label for="bk-name">Full name</label>
+              <input id="bk-name" name="name" type="text" autocomplete="name" placeholder="e.g. Nusrat Jahan" required>
+              <p class="bk-field-error"></p>
+            </div>
+            <div class="bk-field">
+              <label for="bk-email">Email</label>
+              <input id="bk-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+              <p class="bk-field-error"></p>
+            </div>
+            <div class="bk-field">
+              <label for="bk-phone">Phone</label>
+              <input id="bk-phone" name="phone" type="tel" autocomplete="tel" placeholder="Your phone number" required>
+              <p class="bk-field-error"></p>
+            </div>
+            <div class="bk-field">
+              <label for="bk-people">Number of people</label>
+              <div class="bk-select">
+                <select id="bk-people" name="people">
+                  <option>Just me</option>
+                  <option>2 people</option>
+                  <option>3–5 people</option>
+                  <option>6 or more</option>
+                </select>
+              </div>
+            </div>
+            <div class="bk-field bk-field--wide">
+              <label for="bk-notes">Anything we should know? (optional)</label>
+              <textarea id="bk-notes" name="notes" placeholder="Tell us about the look, mood or occasion you have in mind…"></textarea>
+            </div>
+          </div>
+        </fieldset>
+      </div>
+
+      <!-- Live summary -->
+      <aside class="bk-summary" aria-label="Your booking">
+        <div class="bk-sum-head">
+          <p class="bk-sum-eyebrow">Your booking</p>
+          <p class="bk-sum-title" data-sum="service">Choose a session</p>
+        </div>
+        <dl class="bk-sum-rows">
+          <div><dt>Package</dt><dd data-sum="package">—</dd></div>
+          <div><dt>Date</dt><dd data-sum="date">—</dd></div>
+          <div><dt>Time</dt><dd data-sum="time">—</dd></div>
+          <div><dt>Duration</dt><dd data-sum="duration">—</dd></div>
+          <div><dt>Location</dt><dd data-sum="location">—</dd></div>
+        </dl>
+        <div class="bk-sum-total"><span>Total</span><strong data-sum="total">—</strong></div>
+        <p class="bk-sum-includes" data-sum="includes">Pick a package to see what's included.</p>
+        <div class="bk-sum-help">
+          <p>Questions before you book?</p>
+          <p class="bk-sum-contact"><a href="mailto:support@vidsync.com">support@vidsync.com</a> · <a href="tel:+18001234567">+1-800-123-4567</a></p>
+        </div>
+      </aside>
+
+      <div class="bk-submit">
+        <button class="btn btn-primary btn-block" type="submit">Request booking</button>
+        <p>No payment now. We'll confirm availability by email within 24 hours.</p>
+      </div>
+
+      <!-- Shown after a successful (pretend) submit -->
+      <div class="bk-done" hidden tabindex="-1">
+        <p class="eyebrow">Request sent</p>
+        <h2 class="bk-done-title">Thank you<span data-done="name"></span>!</h2>
+        <p class="bk-done-text" data-done="text"></p>
+        <div class="bk-done-actions">
+          <a href="index.html" class="btn btn-primary">Back to home</a>
+          <a href="portfolio.html" class="btn btn-outline">Browse our work</a>
+        </div>
+      </div>
+    </form>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo logo-light" aria-label="Plasma studio — home">
+          <span class="logo-mark"><img src="assets/icons/logo-light.svg" alt="" width="30" height="39"></span>
+          <span class="logo-text">Plasma studio</span>
+        </a>
+        <p>Portrait and lifestyle photography studio capturing real moments with natural light, honest emotion and timeless edits.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <p class="footer-title">Quick Links</p>
+          <a href="about.html">About</a>
+          <a href="index.html#services">Services</a>
+          <a href="portfolio.html">Portfolio</a>
+        </div>
+        <div class="footer-col footer-contact">
+          <p class="footer-title">Contact Us</p>
+          <a href="mailto:support@vidsync.com" class="contact-item"><span class="contact-icon"><img src="assets/icons/mail.svg" alt="" width="20" height="20"></span>support@vidsync.com</a>
+          <a href="tel:+18001234567" class="contact-item"><span class="contact-icon"><img src="assets/icons/phone.svg" alt="" width="20" height="20"></span>+1-800-123-4567</a>
+          <p class="contact-item"><span class="contact-icon"><img src="assets/icons/location.svg" alt="" width="20" height="20"></span>123 Scheduler St, Tech City, USA</p>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-credit">
+      <p>Designed &amp; Developed by Kazi Mabruk</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

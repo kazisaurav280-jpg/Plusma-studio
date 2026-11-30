@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plasma Studio — Portrait & Lifestyle Photography</title>
+  <meta name="description" content="Portraits, personal branding, couples, and lifestyle sessions with a natural, timeless feel.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500&family=Inter:wght@400;500&family=Manrope:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Plasma studio — home">
+        <span class="logo-mark"><img src="assets/icons/logo-dark.svg" alt="" width="30" height="39"></span>
+        <span class="logo-text">Plasma studio</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main">
+        <a href="index.html" class="nav-link is-active" aria-current="page">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <div class="nav-dropdown">
+          <button class="nav-link nav-dropdown-toggle" aria-expanded="false" aria-controls="services-menu">
+            Services <img src="assets/icons/chevron-down.svg" alt="" width="24" height="24">
+          </button>
+          <ul class="nav-dropdown-menu" id="services-menu">
+            <li><a href="service-modeling.html">Modeling Photography</a></li>
+            <li><a href="service-product.html">Product Photography</a></li>
+            <li><a href="service-couples.html">Couples Sessions</a></li>
+            <li><a href="service-family.html">Family Photography</a></li>
+            <li><a href="service-event.html">Event Photography</a></li>
+          </ul>
+        </div>
+        <a href="portfolio.html" class="nav-link">Portfolio</a>
+      </nav>
+
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <img src="assets/icons/menu.svg" alt="" width="24" height="24">
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ MOBILE MENU ============ -->
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <div class="mobile-menu-header">
+      <a href="index.html" class="logo" aria-label="Plasma studio — home">
+        <span class="logo-mark"><img src="assets/icons/logo-dark.svg" alt="" width="30" height="39"></span>
+        <span class="logo-text">Plasma studio</span>
+      </a>
+      <button class="menu-close" aria-label="Close menu">
+        <img src="assets/icons/close.svg" alt="" width="24" height="24">
+      </button>
+    </div>
+    <nav class="mobile-nav" aria-label="Mobile">
+      <a href="index.html" class="mobile-nav-item is-active" aria-current="page">
+        Home <img src="assets/icons/active-dot.svg" alt="" width="8" height="8">
+      </a>
+      <a href="about.html" class="mobile-nav-item">About</a>
+      <button class="mobile-nav-item mobile-services-toggle" aria-expanded="false" aria-controls="mobile-services">
+        Services <img src="assets/icons/chevron-up.svg" alt="" width="24" height="24" class="chev">
+      </button>
+      <div class="mobile-services" id="mobile-services">
+        <a href="service-modeling.html">Modeling Photography</a>
+        <a href="service-product.html">Product Photography</a>
+        <a href="service-couples.html">Couples Sessions</a>
+        <a href="service-family.html">Family Photography</a>
+        <a href="service-event.html">Event Photography</a>
+      </div>
+      <a href="portfolio.html" class="mobile-nav-item">Portfolio</a>
+    </nav>
+    <div class="mobile-menu-footer">
+      <a href="book.html" class="btn btn-primary btn-block">Book a session</a>
+      <div class="mobile-menu-contact">
+        <p class="mm-title">Get in touch</p>
+        <a href="mailto:support@vidsync.com">support@vidsync.com</a>
+        <a href="tel:+18001234567">+1-800-123-4567</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero-top">
+        <h1 class="hero-title">Photography that captures <br class="d-only">real moments, beautifully</h1>
+        <div class="hero-aside">
+          <p class="hero-sub">Portraits, personal branding, couples, and lifestyle sessions with a natural, timeless feel</p>
+          <div class="hero-actions">
+            <a href="book.html" class="btn btn-primary">Book a session</a>
+            <a href="portfolio.html" class="btn btn-secondary">View portfolio</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Desktop / tablet: photo arc -->
+      <div class="hero-arc" aria-hidden="true">
+        <div class="arc-piece arc-1"><img src="assets/images/hero-arc-1.png" alt=""></div>
+        <div class="arc-piece arc-2"><img src="assets/images/hero-arc-2.png" alt=""></div>
+        <div class="arc-piece arc-3"><img src="assets/images/hero-arc-3.png" alt=""></div>
+        <div class="arc-piece arc-4"><img src="assets/images/hero-arc-4.png" alt=""></div>
+        <div class="arc-piece arc-5"><img src="assets/images/hero-arc-5.png" alt=""></div>
+        <div class="arc-circle"></div>
+      </div>
+
+      <!-- Mobile: swipe carousel -->
+      <div class="hero-carousel" aria-label="Featured photos">
+        <div class="hero-track" tabindex="0">
+          <img src="assets/images/hero-1.png" alt="Man in a padded vest looking at his phone">
+          <img src="assets/images/hero-2.jpg" alt="Fashion portrait with sunglasses and a checked jacket">
+          <img src="assets/images/hero-3.jpg" alt="Man in a beige suit">
+          <img src="assets/images/hero-4.jpg" alt="Couple sharing a kiss in a meadow">
+          <img src="assets/images/hero-5.jpg" alt="Smiling family portrait at home">
+        </div>
+        <div class="dots" role="tablist" aria-label="Choose photo"></div>
+      </div>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="stats section-dark">
+      <div class="container stats-inner">
+        <ul class="stats-grid">
+          <li class="stat"><span class="stat-num">500+</span><span class="stat-label">Sessions</span></li>
+          <li class="stat"><span class="stat-num">98%</span><span class="stat-label">Happy Clients</span></li>
+          <li class="stat"><span class="stat-num">48h</span><span class="stat-label">Delivery</span></li>
+          <li class="stat"><span class="stat-num">8+</span><span class="stat-label">Years</span></li>
+        </ul>
+        <div class="stats-media">
+          <img class="stats-image" src="assets/images/wedding.jpg" alt="Bride and groom on a hilltop overlooking a valley" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT INTRO ============ -->
+    <section class="about">
+      <div class="about-inner">
+        <!-- Flip card: front photo turns over on hover (tap on touch screens) -->
+        <div class="about-image flip-card">
+          <div class="flip-inner">
+            <div class="flip-face flip-front">
+              <img src="assets/images/photographer.jpg" alt="Photographer shooting through pink flowers" loading="lazy">
+            </div>
+            <div class="flip-face flip-back">
+              <figure class="flip-quote">
+                <blockquote>"A Great Photograph Is Never An Accident, It's The Intersection Of Sharp Brand Strategy And Relentless Creative Direction. We Build Visual Narratives Designed Not Just To Be Seen, But To Be Remembered."</blockquote>
+                <figcaption class="flip-quote-author">
+                  <img src="assets/images/team-tanvir.jpg" alt="Tanvir Hassan" loading="lazy">
+                  <span>
+                    <span class="fq-name">Tanvir Hassan</span>
+                    <span class="fq-role">Founder / Lead Photographer</span>
+                  </span>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+        <div class="about-panel">
+          <div class="about-copy">
+            <h2>We Photograph People As They Really Are</h2>
+            <p>We are portrait and lifestyle photographers based in New York. We specialize in natural, timeless imagery that feels editorial but never staged. My goal is simple: your photos should look like you, just beautifully lit.</p>
+            <p>Whether you're refreshing your headshot, documenting your brand, or capturing a milestone, I'll guide you through a relaxed session that delivers images you'll actually want to use.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHAT YOU CAN EXPECT ============ -->
+    <section class="expect">
+      <div class="expect-inner">
+        <div class="expect-head">
+          <h2 class="section-title">What You <br class="d-only">Can Expect <br class="d-only">From Us</h2>
+          <p class="section-sub">Portraits, personal branding, couples, and lifestyle sessions with a natural, timeless feel</p>
+        </div>
+        <div class="expect-grid">
+          <article class="expect-card">
+            <h3>Relaxed experience</h3>
+            <p>Sessions feel easy and natural, no stiff poses.</p>
+          </article>
+          <article class="expect-card">
+            <h3>Guided posing</h3>
+            <p>I direct you every step. You won't feel lost.</p>
+          </article>
+          <article class="expect-card">
+            <h3>Polished editing</h3>
+            <p>Clean, consistent edits that enhance without overdoing it.</p>
+          </article>
+          <article class="expect-card">
+            <h3>Consistent quality</h3>
+            <p>Every image meets the same high standard.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHAT WE OFFER ============ -->
+    <section class="offer" id="services">
+      <div class="section-head">
+        <h2 class="section-title">What We Offer</h2>
+        <p class="section-sub">Portraits, personal branding, couples, and lifestyle sessions with a natural, timeless feel</p>
+      </div>
+      <div class="offer-list">
+        <img class="offer-feature m-only" src="assets/images/service-modeling.jpg" alt="Model seated in a cream suit" loading="lazy">
+        <!-- Desktop: each row's photo slides open on hover (see "WHAT WE OFFER" in styles.css) -->
+        <a href="service-modeling.html" class="offer-row">
+          <span class="offer-title-wrap">
+            <span class="offer-thumb"><img src="assets/images/service-modeling.jpg" alt="" loading="lazy"></span>
+            <span class="offer-title">Modeling Photography</span>
+          </span>
+          <span class="offer-desc">Polished, natural portraits for social media, personal milestones, or professional use.</span>
+          <span class="offer-arrow" aria-hidden="true"></span>
+        </a>
+        <a href="service-product.html" class="offer-row">
+          <span class="offer-title-wrap">
+            <span class="offer-thumb"><img src="assets/images/service-product.png" alt="" loading="lazy"></span>
+            <span class="offer-title">Product Photography</span>
+          </span>
+          <span class="offer-desc">Strategic imagery for entrepreneurs and creatives building trust with their audience.</span>
+          <span class="offer-arrow" aria-hidden="true"></span>
+        </a>
+        <a href="service-couples.html" class="offer-row">
+          <span class="offer-title-wrap">
+            <span class="offer-thumb"><img src="assets/images/service-couples.jpg" alt="" loading="lazy" style="object-position: center top"></span>
+            <span class="offer-title">Couples Sessions</span>
+          </span>
+          <span class="offer-desc">Genuine, unposed moments for couples who want something natural and romantic.</span>
+          <span class="offer-arrow" aria-hidden="true"></span>
+        </a>
+        <a href="service-family.html" class="offer-row">
+          <span class="offer-title-wrap">
+            <span class="offer-thumb"><img src="assets/images/service-family.png" alt="" loading="lazy"></span>
+            <span class="offer-title">Family Photography</span>
+          </span>
+          <span class="offer-desc">Real connections, real smiles, beautifully documented for families of every size.</span>
+          <span class="offer-arrow" aria-hidden="true"></span>
+        </a>
+        <a href="service-event.html" class="offer-row">
+          <span class="offer-title-wrap">
+            <span class="offer-thumb"><img src="assets/images/service-event.jpg" alt="" loading="lazy"></span>
+            <span class="offer-title">Event Photography</span>
+          </span>
+          <span class="offer-desc">Candid, high-quality coverage for corporate events, launches, and private gatherings.</span>
+          <span class="offer-arrow" aria-hidden="true"></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ SEE OUR WORKS ============ -->
+    <section class="works section-dark">
+      <div class="works-grid">
+        <div class="works-head">
+          <h2 class="section-title">See Our <br class="d-only">Works</h2>
+          <p class="section-sub">Every session is tailored to you, your style, your timeline, your goals.</p>
+        </div>
+        <div class="works-track" tabindex="0" aria-label="Our works">
+          <a href="portfolio.html#family" class="work-card work-1">
+            <img src="assets/images/work-family.jpg" alt="Family of four smiling together on a sofa" loading="lazy">
+            <span class="work-title">Family Photography</span>
+          </a>
+          <a href="portfolio.html#couples" class="work-card work-2">
+            <img src="assets/images/work-couples.jpg" alt="Couple embracing outdoors in cream outfits" loading="lazy">
+            <span class="work-title">Couples Sessions</span>
+          </a>
+          <a href="portfolio.html#product" class="work-card work-3">
+            <img src="assets/images/work-product.jpg" alt="Beer bottle styled on a rocky beach" loading="lazy" style="object-position: center 86%">
+            <span class="work-title">Product Photography</span>
+          </a>
+          <!-- Extra works: hidden on desktop (the arrows rotate them into the 3 frames above),
+               shown as extra swipe cards on phones -->
+          <a href="portfolio.html#modeling" class="work-card work-extra">
+            <img src="assets/images/work-modeling.webp" alt="Model in a pink suit holding peonies on a city rooftop" loading="lazy" style="object-position: center 20%">
+            <span class="work-title">Modeling Photography</span>
+          </a>
+          <a href="portfolio.html" class="work-card work-extra">
+            <img src="assets/images/work-event.webp" alt="Smiling woman with curly hair behind a birthday cake" loading="lazy" style="object-position: center 40%">
+            <span class="work-title">Event Photography</span>
+          </a>
+          <a href="portfolio.html" class="work-card work-extra">
+            <img src="assets/images/work-corporate.webp" alt="Two businessmen talking over coffee" loading="lazy" style="object-position: center 30%">
+            <span class="work-title">Corporate Photography</span>
+          </a>
+        </div>
+        <div class="works-controls">
+          <button class="works-prev" aria-label="Previous work"><span class="arrow-circle" aria-hidden="true"></span></button>
+          <button class="works-next" aria-label="Next work"><span class="arrow-circle" aria-hidden="true"></span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRICING ============ -->
+    <section class="pricing">
+      <div class="section-head">
+        <h2 class="section-title">Pricing Plans</h2>
+        <p class="section-sub">Simple, transparent packages. Every session includes guided posing and professionally edited images.</p>
+      </div>
+      <div class="plans">
+        <article class="plan">
+          <div class="plan-info">
+            <p class="plan-price">$350</p>
+            <h3 class="plan-name">Basic</h3>
+            <p class="plan-desc">A focused portrait session perfect for headshots and profile updates.</p>
+          </div>
+          <hr class="plan-divider">
+          <ul class="plan-features">
+            <li>1-hour session</li>
+            <li>1 location</li>
+            <li>15 edited images</li>
+            <li>Online gallery</li>
+            <li>No commitment</li>
+          </ul>
+          <a href="book.html?plan=basic" class="btn btn-outline btn-block plan-btn">Get started</a>
+        </article>
+        <article class="plan">
+          <div class="plan-info">
+            <p class="plan-price">$650</p>
+            <h3 class="plan-name">Exclusive</h3>
+            <p class="plan-desc">Our go-to package for branding, couples, and personal projects.</p>
+          </div>
+          <hr class="plan-divider">
+          <ul class="plan-features">
+            <li>2-hour session</li>
+            <li>1 location</li>
+            <li>35 edited images</li>
+            <li>Planning call</li>
+            <li>Online gallery</li>
+          </ul>
+          <a href="book.html?plan=exclusive" class="btn btn-outline btn-block plan-btn">Get started</a>
+        </article>
+        <article class="plan">
+          <div class="plan-info">
+            <p class="plan-price">$30<span class="plan-per">/ month</span></p>
+            <h3 class="plan-name">Platinum</h3>
+            <p class="plan-desc">A half-day session with full creative direction and planning.</p>
+          </div>
+          <hr class="plan-divider">
+          <ul class="plan-features">
+            <li>4-hour session</li>
+            <li>Multiple locations</li>
+            <li>60+ edited images</li>
+            <li>Full planning</li>
+            <li>Print-ready files</li>
+          </ul>
+          <a href="book.html?plan=platinum" class="btn btn-outline btn-block plan-btn">Get started</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIAL ============ -->
+    <section class="testimonial">
+      <div class="testimonial-inner">
+        <img class="testimonial-photo" src="assets/images/testimonial-client.jpg" alt="Portrait of Artemisia Udinese" loading="lazy">
+        <div class="testimonial-body">
+          <img class="quote-mark" src="assets/icons/quote.svg" alt="" width="64" height="54">
+          <blockquote class="testimonial-text">I booked a personal branding session expecting the usual stiff headshots, and came away with photos that actually feel like me. Every pose was guided, so I never felt awkward in front of the camera. The edited gallery arrived in two days, and I've used the images on my website, LinkedIn, and every campaign since. Clients now tell me my photos make me look approachable.</blockquote>
+          <div class="testimonial-footer">
+            <div class="author">
+              <p class="author-name">Artemisia Udinese</p>
+              <p class="author-role">Marketing Specialist</p>
+            </div>
+            <div class="slider-arrows">
+              <button class="testi-prev" aria-label="Previous testimonial"><span class="arrow-circle" aria-hidden="true"></span></button>
+              <button class="testi-next" aria-label="Next testimonial"><span class="arrow-circle" aria-hidden="true"></span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta" id="contact">
+      <div class="cta-copy">
+        <h2>Let's Create Something Beautiful Together</h2>
+        <p>Reach out and let's plan a session that feels like you.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="book.html" class="btn btn-light">Book a session</a>
+        <a href="portfolio.html" class="btn btn-outline-light">View portfolio</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo logo-light" aria-label="Plasma studio — home">
+          <span class="logo-mark"><img src="assets/icons/logo-light.svg" alt="" width="30" height="39"></span>
+          <span class="logo-text">Plasma studio</span>
+        </a>
+        <p>Portrait and lifestyle photography studio capturing real moments with natural light, honest emotion and timeless edits.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <p class="footer-title">Quick Links</p>
+          <a href="about.html">About</a>
+          <a href="index.html#services">Services</a>
+          <a href="portfolio.html">Portfolio</a>
+        </div>
+        <div class="footer-col footer-contact">
+          <p class="footer-title">Contact Us</p>
+          <a href="mailto:support@vidsync.com" class="contact-item"><span class="contact-icon"><img src="assets/icons/mail.svg" alt="" width="20" height="20"></span>support@vidsync.com</a>
+          <a href="tel:+18001234567" class="contact-item"><span class="contact-icon"><img src="assets/icons/phone.svg" alt="" width="20" height="20"></span>+1-800-123-4567</a>
+          <p class="contact-item"><span class="contact-icon"><img src="assets/icons/location.svg" alt="" width="20" height="20"></span>123 Scheduler St, Tech City, USA</p>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-credit">
+      <p>Designed &amp; Developed by Kazi Mabruk</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
